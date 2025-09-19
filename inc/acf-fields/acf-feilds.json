@@ -1,0 +1,263 @@
+[
+    {
+        "key": "group_landing_page",
+        "title": "Landing Page Fields",
+        "fields": [
+            {
+                "key": "field_hero_logo",
+                "label": "hero_logo",
+                "name": "hero_logo",
+                "type": "image"
+            },
+            {
+                "key": "field_hero_highlight_text",
+                "label": "hero_highlight_text",
+                "name": "hero_highlight_text",
+                "type": "text"
+            },
+            {
+                "key": "field_hero_title",
+                "label": "hero_title",
+                "name": "hero_title",
+                "type": "text"
+            },
+            {
+                "key": "field_hero_subtitle",
+                "label": "hero_subtitle",
+                "name": "hero_subtitle",
+                "type": "textarea"
+            },
+            {
+                "key": "field_hero_list",
+                "label": "hero_list",
+                "name": "hero_list",
+                "type": "repeater",
+                "sub_fields": [
+                    {
+                        "key": "field_hero_list_text",
+                        "label": "Text",
+                        "name": "text",
+                        "type": "text"
+                    }
+                ]
+            },
+            {
+                "key": "field_hero_card_title",
+                "label": "hero_card_title",
+                "name": "hero_card_title",
+                "type": "text"
+            },
+            {
+                "key": "field_hero_card_text",
+                "label": "hero_card_text",
+                "name": "hero_card_text",
+                "type": "textarea"
+            },
+            {
+                "key": "field_hero_card_features",
+                "label": "hero_card_features",
+                "name": "hero_card_features",
+                "type": "repeater",
+                "sub_fields": [
+                    {
+                        "key": "field_hero_card_feature_text",
+                        "label": "Text",
+                        "name": "text",
+                        "type": "text"
+                    }
+                ]
+            },
+            {
+                "key": "field_hero_card_button_text",
+                "label": "hero_card_button_text",
+                "name": "hero_card_button_text",
+                "type": "text"
+            },
+            {
+                "key": "field_hero_card_image",
+                "label": "hero_card_image",
+                "name": "hero_card_image",
+                "type": "image"
+            },
+            {
+                "key": "field_feature2_title",
+                "label": "feature2_title",
+                "name": "feature2_title",
+                "type": "text"
+            },
+            {
+                "key": "field_feature2_subtitle",
+                "label": "feature2_subtitle",
+                "name": "feature2_subtitle",
+                "type": "textarea"
+            },
+            {
+                "key": "field_feature2_card_title",
+                "label": "feature2_card_title",
+                "name": "feature2_card_title",
+                "type": "text"
+            },
+            {
+                "key": "field_feature2_card_list",
+                "label": "feature2_card_list",
+                "name": "feature2_card_list",
+                "type": "repeater",
+                "sub_fields": [
+                    {
+                        "key": "field_feature2_card_list_text",
+                        "label": "Text",
+                        "name": "text",
+                        "type": "text"
+                    }
+                ]
+            },
+            {
+                "key": "field_feature2_card_button_text",
+                "label": "feature2_card_button_text",
+                "name": "feature2_card_button_text",
+                "type": "text"
+            },
+            {
+                "key": "field_features_ordered_list",
+                "label": "features_ordered_list",
+                "name": "features_ordered_list",
+                "type": "repeater",
+                "sub_fields": [
+                    {
+                        "key": "field_features_ordered_list_feature_title",
+                        "label": "feature_title",
+                        "name": "feature_title",
+                        "type": "text"
+                    },
+                    {
+                        "key": "field_features_ordered_list_feature_items",
+                        "label": "feature_items",
+                        "name": "feature_items",
+                        "type": "repeater",
+                        "sub_fields": [
+                            {
+                                "key": "field_features_ordered_list_feature_item_text",
+                                "label": "Text",
+                                "name": "text",
+                                "type": "text"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "key": "field_section4_title",
+                "label": "section4_title",
+                "name": "section4_title",
+                "type": "text"
+            },
+            {
+                "key": "field_section4_description",
+                "label": "section4_description",
+                "name": "section4_description",
+                "type": "textarea"
+            },
+            {
+                "key": "field_feature_table",
+                "label": "feature_table",
+                "name": "feature_table",
+                "type": "repeater",
+                "sub_fields": [
+                    {
+                        "key": "field_feature_table_col1",
+                        "label": "col1",
+                        "name": "col1",
+                        "type": "text"
+                    },
+                    {
+                        "key": "field_feature_table_col2",
+                        "label": "col2",
+                        "name": "col2",
+                        "type": "text"
+                    },
+                    {
+                        "key": "field_feature_table_col3",
+                        "label": "col3",
+                        "name": "col3",
+                        "type": "text"
+                    }
+                ]
+            },
+            {
+                "key": "field_section4_additional_lists",
+                "label": "section4_additional_lists",
+                "name": "section4_additional_lists",
+                "type": "repeater",
+                "sub_fields": [
+                    {
+                        "key": "field_section4_additional_lists_text",
+                        "label": "Text",
+                        "name": "text",
+                        "type": "text"
+                    }
+                ]
+            },
+            {
+                "key": "field_cta_text",
+                "label": "cta_text",
+                "name": "cta_text",
+                "type": "textarea"
+            },
+            {
+                "key": "field_cta_button_text",
+                "label": "cta_button_text",
+                "name": "cta_button_text",
+                "type": "text"
+            },
+            {
+                "key": "field_footer_logo",
+                "label": "footer_logo",
+                "name": "footer_logo",
+                "type": "image"
+            },
+            {
+                "key": "field_footer_social_links",
+                "label": "footer_social_links",
+                "name": "footer_social_links",
+                "type": "repeater",
+                "sub_fields": [
+                    {
+                        "key": "field_footer_social_links_url",
+                        "label": "url",
+                        "name": "url",
+                        "type": "url"
+                    },
+                    {
+                        "key": "field_footer_social_links_icon",
+                        "label": "icon",
+                        "name": "icon",
+                        "type": "text"
+                    }
+                ]
+            },
+            {
+                "key": "field_footer_text_blocks",
+                "label": "footer_text_blocks",
+                "name": "footer_text_blocks",
+                "type": "repeater",
+                "sub_fields": [
+                    {
+                        "key": "field_footer_text_blocks_textarea",
+                        "label": "Textarea",
+                        "name": "textarea",
+                        "type": "textarea"
+                    }
+                ]
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "page_template",
+                    "operator": "==",
+                    "value": "page-landing.php"
+                }
+            ]
+        ]
+    }
+]

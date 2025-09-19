@@ -1,0 +1,18 @@
+/**
+Theme Name: Greeny - Landing Page
+Author: Yash B
+Author URI: http://wpastra.com/about/
+Description: A purpose-built Astra child theme crafted for high-impact marketing pages. Features a custom landing-page template with dynamic Gutenberg/ACF content, lightweight SCSS/CSS, and performance-first architecture. Optimized for Core Web Vitals, SEO, and effortless updates by non-technical editors.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: greeny
+Template: astra
+Tags: landing-page, responsive, seo-friendly, performance
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  font-family: "Roboto", sans-serif;
+}
