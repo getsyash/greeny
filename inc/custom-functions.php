@@ -36,6 +36,36 @@ function greeny_fix_svg_thumbnails( $response, $_attachment, $_meta ) {
 add_filter( 'wp_prepare_attachment_for_js', 'greeny_fix_svg_thumbnails', 10, 3 );
 
 /**
+ * Add <svg> and <path> tags to the allowed HTML for `wp_kses_post()`.
+ *
+ * @param array  $tags    The currently allowed HTML tags and attributes.
+ * @param string $context Context for which to add SVG support (e.g., 'post').
+ * @return array Modified list of allowed HTML tags and attributes.
+ */
+function greeny_allow_svg_tags( $tags, $context ) {
+	if ( 'post' === $context ) {
+		$tags['svg']  = array(
+			'class'       => true,
+			'xmlns'       => true,
+			'width'       => true,
+			'height'      => true,
+			'viewBox'     => true,
+			'aria-hidden' => true,
+			'role'        => true,
+			'fill'        => true,
+		);
+		$tags['path'] = array(
+			'd'      => true,
+			'fill'   => true,
+			'stroke' => true,
+		);
+	}
+	return $tags;
+}
+add_filter( 'wp_kses_allowed_html', 'greeny_allow_svg_tags', 10, 2 );
+
+
+/**
  * Register required plugins using TGMPA.
  *
  * @return void
@@ -106,6 +136,7 @@ function greeny_clear_acf_field_cache( $post_id ) {
 		'hero_section',
 		'second_section',
 		'third_section',
+		'global_items',
 	);
 	foreach ( $fields_to_clear as $field_name ) {
 		$cache_key = 'greeny_acf_' . $post_id . '_' . md5( $field_name );
@@ -250,7 +281,7 @@ function greeny_render_third_section( $third_section ) {
 				}
 				echo '</tr></thead>';
 				echo '<tbody>';
-				for ( $i = 1; $i <= $num_rows - 1 ; $i++ ) {
+				for ( $i = 1; $i <= $num_rows - 1; $i++ ) {
 					echo '<tr>';
 					$col1 = $table_content['column_1'][ 'row_' . $i ] ?? '';
 					echo '<td>' . esc_html( $col1 ) . '</td>';

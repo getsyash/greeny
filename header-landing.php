@@ -38,12 +38,11 @@ if ( ! defined( 'ABSPATH' ) ) {
 	<?php astra_body_top(); ?>
 	<?php wp_body_open(); ?>
 	<header class="header-area header-sticky" data-wow-duration="0.75s" data-wow-delay="0s">
-		<div class="ast-container">
-			<div class="ast-builder-grid-row ast-builder-grid-row-has-sides ast-builder-grid-row-no-center">
+		<div class="ast-container">			
+			<nav class="main-nav ast-builder-grid-row ast-builder-grid-row-has-sides ast-builder-grid-row-no-center">
 				<a href="index.html" class="logo">
 					<img src="<?php echo esc_url( GREENY_THEME_DIR_URI . '/assets/images/Greeny-Logo.svg' ); ?>" alt="Greeny Logo">
 				</a>
-				<nav class="main-nav">
 				<?php
 					wp_nav_menu(
 						array(
@@ -56,7 +55,6 @@ if ( ! defined( 'ABSPATH' ) ) {
 					<a class='menu-trigger'>
 						<span>Menu</span>
 					</a>
-				</nav>
-			</div>
+			</nav>
 		</div>
 	</header>

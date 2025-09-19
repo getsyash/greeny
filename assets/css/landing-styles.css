@@ -108,9 +108,7 @@ header.header-area.background-header {
 @media (max-width: 992px) {
 
 	.header-area .main-nav .nav li:last-child,
-	.background-header .main-nav .nav li:last-child {
-		display: none;
-	}
+	.background-header .main-nav .nav li:last-child {}
 
 	.header-area .main-nav .nav li:nth-child(6),
 	.background-header .main-nav .nav li:nth-child(6) {
@@ -138,9 +136,9 @@ header.header-area.background-header {
 	}
 
 	.header-area {
-		background-color: #f7f7f7;
+		background-color: #0D0D2B;
 		padding: 0px 15px;
-		height: 100px;
+		height: auto;
 		box-shadow: none;
 		text-align: center;
 	}
@@ -150,7 +148,7 @@ header.header-area.background-header {
 	}
 
 	.header-area .logo {
-		margin-left: 30px;
+		text-align: left;
 	}
 
 	.header-area .menu-trigger {
@@ -178,10 +176,15 @@ header.header-area.background-header {
 
 	.header-area .main-nav .nav li:first-child {
 		border-top: 1px solid #eee;
+		margin: 0;
 	}
 
 	.header-area.header-sticky .nav {
-		margin-top: 100px;
+		margin-top: 80px;
+		position: absolute;
+		top: 0;
+		width: 100%;
+		left: 0;
 	}
 
 	.header-area .main-nav .nav li {
@@ -527,6 +530,7 @@ button.cta-btn {
 
 .featured-card-holder {
 	background: #0D0D2B;
+	border-radius: 15px;
 }
 
 .featured-card-holder .cyan-eclipse.bottom {
@@ -578,4 +582,166 @@ footer.site-footer {
 .footer-description {
 	flex: 0 1 70%;
 	color: #fff;
+}
+
+.social-container {
+	display: flex;
+	gap: 15px;
+	margin-top: 10px;
+}
+
+
+
+.header-area .main-nav .menu-trigger {
+	cursor: pointer;
+	display: block;
+	position: absolute;
+	top: 33px;
+	width: 32px;
+	height: 40px;
+	text-indent: -9999em;
+	z-index: 99;
+	right: 40px;
+	display: none;
+}
+
+.background-header .main-nav .menu-trigger {
+	top: 23px;
+}
+
+.header-area .main-nav .menu-trigger span,
+.header-area .main-nav .menu-trigger span:before,
+.header-area .main-nav .menu-trigger span:after {
+	-moz-transition: all 0.4s;
+	-o-transition: all 0.4s;
+	-webkit-transition: all 0.4s;
+	transition: all 0.4s;
+	background-color: #fff;
+	display: block;
+	position: absolute;
+	width: 30px;
+	height: 2px;
+	left: 0;
+}
+
+.background-header .main-nav .menu-trigger span,
+.background-header .main-nav .menu-trigger span:before,
+.background-header .main-nav .menu-trigger span:after {
+	background-color: #fff;
+}
+
+.header-area .main-nav .menu-trigger span:before,
+.header-area .main-nav .menu-trigger span:after {
+	-moz-transition: all 0.4s;
+	-o-transition: all 0.4s;
+	-webkit-transition: all 0.4s;
+	transition: all 0.4s;
+	background-color: #fff;
+	display: block;
+	position: absolute;
+	width: 30px;
+	height: 2px;
+	left: 0;
+	width: 100%;
+}
+
+.background-header .main-nav .menu-trigger span:before,
+.background-header .main-nav .menu-trigger span:after {
+	background-color: #fff;
+}
+
+.header-area .main-nav .menu-trigger span:before,
+.header-area .main-nav .menu-trigger span:after {
+	content: "";
+}
+
+.header-area .main-nav .menu-trigger span {
+	top: 16px;
+}
+
+.header-area .main-nav .menu-trigger span:before {
+	-moz-transform-origin: 33% 100%;
+	-ms-transform-origin: 33% 100%;
+	-webkit-transform-origin: 33% 100%;
+	transform-origin: 33% 100%;
+	top: -10px;
+	z-index: 10;
+}
+
+.header-area .main-nav .menu-trigger span:after {
+	-moz-transform-origin: 33% 0;
+	-ms-transform-origin: 33% 0;
+	-webkit-transform-origin: 33% 0;
+	transform-origin: 33% 0;
+	top: 10px;
+}
+
+.header-area .main-nav .menu-trigger.active span,
+.header-area .main-nav .menu-trigger.active span:before,
+.header-area .main-nav .menu-trigger.active span:after {
+	background-color: transparent;
+	width: 100%;
+}
+
+.header-area .main-nav .menu-trigger.active span:before {
+	-moz-transform: translateY(6px) translateX(1px) rotate(45deg);
+	-ms-transform: translateY(6px) translateX(1px) rotate(45deg);
+	-webkit-transform: translateY(6px) translateX(1px) rotate(45deg);
+	transform: translateY(6px) translateX(1px) rotate(45deg);
+	background-color: #fff;
+}
+
+.background-header .main-nav .menu-trigger.active span:before {
+	background-color: #fff;
+}
+
+.header-area .main-nav .menu-trigger.active span:after {
+	-moz-transform: translateY(-6px) translateX(1px) rotate(-45deg);
+	-ms-transform: translateY(-6px) translateX(1px) rotate(-45deg);
+	-webkit-transform: translateY(-6px) translateX(1px) rotate(-45deg);
+	transform: translateY(-6px) translateX(1px) rotate(-45deg);
+	background-color: #fff;
+}
+
+
+
+@media (max-width: 992px) {
+
+	.main-banner .ast-builder-grid-row {
+		display: flex;
+		flex-direction: column;
+		gap: 50px;
+	}
+
+	.main-banner {
+		padding-top: 150px;
+		padding-bottom: 150px;
+	}
+
+	.main-banner .cyan-eclipse {
+		transform: translateY(-10%);
+	}
+
+	.main-banner .cyan-eclipse.bottom {
+		display: none;
+	}
+
+	.second-section .ast-container,
+	.third-section .ast-container {
+		padding-left: 20px;
+		padding-right: 20px;
+	}
+
+	footer.site-footer .ast-container {
+		flex-direction: column;
+		gap: 50px;
+	}
+}
+
+@media (max-width: 767px) {
+
+	.feature-card {
+		flex-direction: column;
+        gap: 20px;
+	}
 }
